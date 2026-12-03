@@ -144,10 +144,8 @@ ol.steps b { font-weight: 600; color: var(--ink); }
 .after-nums { margin-top: 18px; }
 .after-nums b { font-weight: 700; color: var(--ink); }
 
-/* closing: the NDA line and credits */
-.nda { max-width: 640px; font: 600 19px/1.45 var(--font-text); color: var(--text); }
-.nda a { text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 3px; }
-.small { margin-top: 22px; max-width: 72ch; font-size: 14px; line-height: 1.5; color: var(--text-3); }
+/* closing: the credits */
+.small { margin-top: 0; max-width: 72ch; font-size: 14px; line-height: 1.5; color: var(--text-3); }
 
 footer { margin-top: 24px; }
 /* footer: the kit's closing band on blue; contact and links on top, the wordmark across the full width, the clock under it */
@@ -208,7 +206,6 @@ footer { margin-top: 24px; }
   .stage .knob { width: 40px; height: 40px; margin: -20px 0 0 -20px; }
   .nums > div { flex-direction: column; align-items: flex-start; gap: 4px; padding: 12px 18px; } .nums b { margin-left: 0; } .nums span { flex: none; }
   .page .cs { display: none; }
-  .nda { font-size: 17px; }
   .close { padding: 30px 0 36px; }
   .btn { height: 48px; }
   .bar { gap: 10px 12px; min-height: 72px; } .brand { font-size: 18px; }
